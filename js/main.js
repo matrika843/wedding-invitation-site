@@ -2,7 +2,7 @@
    CONFIG — edit these for your own event
    ========================================================= */
 const EVENT_DATE = new Date('2026-11-14T10:42:00+05:30');
-const EVENT_TITLE = 'Ananya & Rohan — Wedding';
+const EVENT_TITLE = 'Navya & Ganesh — Wedding';
 const EVENT_LOCATION = 'Shree Krishna Kalyana Mantapa, Udupi, Karnataka';
 
 /* =========================================================
